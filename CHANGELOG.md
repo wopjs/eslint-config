@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.89](https://github.com/wopjs/eslint-config/compare/v0.1.88...v0.1.89) (2026-12-07)
+
+
+### Build System
+
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#226](https://github.com/wopjs/eslint-config/issues/226)) ([bd57fa5](https://github.com/wopjs/eslint-config/commit/bd57fa58bca40fd18d437ba4592861bb1101232b))
+* **deps:** bump minimatch from 11.0.9 to 11.0.10 ([#228](https://github.com/wopjs/eslint-config/issues/228)) ([4d27c18](https://github.com/wopjs/eslint-config/commit/4d27c185f9a9deda69197f0639921597fa8b8c48))
+
 ## [0.1.88](https://github.com/wopjs/eslint-config/compare/v0.1.87...v0.1.88) (2026-12-01)
 
 
