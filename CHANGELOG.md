@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.90](https://github.com/wopjs/eslint-config/compare/v0.1.89...v0.1.90) (2027-01-01)
+
+
+### Build System
+
+* **deps:** bump the all-deps group with 5 updates ([#229](https://github.com/wopjs/eslint-config/issues/229)) ([4342d83](https://github.com/wopjs/eslint-config/commit/4342d83b58a4b4bf2a0ee54b58d14617851af834))
+
 ## [0.1.89](https://github.com/wopjs/eslint-config/compare/v0.1.88...v0.1.89) (2026-12-07)
 
 
